@@ -1,7 +1,7 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
+require __DIR__.'/web.static.php';
 
-Route::get('/', function () {
-    return view('welcome');
-});
+require __DIR__.'/web.client.php';
+
+require __DIR__.'/web.admin.php';
